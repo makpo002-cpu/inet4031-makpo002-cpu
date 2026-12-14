@@ -1,0 +1,105 @@
+
+===== kube-score workload analysis =====
+[OK] db/default apps/v1/Deployment
+[OK] db/default apps/v1/Deployment
+[CRITICAL] db/default apps/v1/Deployment: (postgres) Ephemeral Storage limit is not set
+[CRITICAL] db/default apps/v1/Deployment: (postgres) Ephemeral Storage request is not set
+[WARNING] db/default apps/v1/Deployment: The pod does not have a matching egress NetworkPolicy
+[OK] db/default apps/v1/Deployment
+[CRITICAL] db/default apps/v1/Deployment: (postgres) ImagePullPolicy is not set to Always
+[SKIPPED] db/default apps/v1/Deployment: Skipped because container-ephemeral-storage-request-equals-limit is ignored
+[CRITICAL] db/default apps/v1/Deployment: Container is missing a readinessProbe
+[OK] db/default apps/v1/Deployment: Pod Topology Spread Constraints
+[OK] db/default apps/v1/Deployment
+[SKIPPED] db/default apps/v1/Deployment: Skipped because container-memory-requests-equal-limits is ignored
+[OK] db/default apps/v1/Deployment
+[OK] db/default apps/v1/Deployment
+[OK] db/default apps/v1/Deployment
+[CRITICAL] db/default apps/v1/Deployment: (postgres) Container has no configured security context
+[SKIPPED] db/default apps/v1/Deployment: Skipped because container-seccomp-profile is ignored
+[SKIPPED] db/default apps/v1/Deployment: Skipped because container-resource-requests-equal-limits is ignored
+[SKIPPED] db/default apps/v1/Deployment: Skipped because container-cpu-requests-equal-limits is ignored
+[SKIPPED] db/default apps/v1/Deployment: Skipped because container-ports-check is ignored
+[CRITICAL] db/default apps/v1/Deployment: (postgres) The container is running with a low user ID
+[CRITICAL] db/default apps/v1/Deployment: (postgres) The container running with a low group ID
+[SKIPPED] db/default apps/v1/Deployment: Skipped because the deployment has less than 2 replicas
+[SKIPPED] db/default apps/v1/Deployment: Skipped because the deployment has less than 2 replicas
+[SKIPPED] db/default apps/v1/Deployment: Skipped because the deployment is not targeted by a HorizontalPodAutoscaler
+[OK] db/default apps/v1/Deployment
+[OK] db/default apps/v1/Deployment
+[WARNING] db/default apps/v1/Deployment: Deployment few replicas
+[OK] postgres-exporter/default apps/v1/Deployment
+[OK] postgres-exporter/default apps/v1/Deployment
+[OK] postgres-exporter/default apps/v1/Deployment
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: (postgres-exporter) ImagePullPolicy is not set to Always
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because container-ephemeral-storage-request-equals-limit is ignored
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: Container is missing a readinessProbe
+[OK] postgres-exporter/default apps/v1/Deployment
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: (postgres-exporter) Container has no configured security context
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because container-seccomp-profile is ignored
+[OK] postgres-exporter/default apps/v1/Deployment: Pod Topology Spread Constraints
+[OK] postgres-exporter/default apps/v1/Deployment
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because container-memory-requests-equal-limits is ignored
+[OK] postgres-exporter/default apps/v1/Deployment
+[OK] postgres-exporter/default apps/v1/Deployment
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because container-resource-requests-equal-limits is ignored
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because container-cpu-requests-equal-limits is ignored
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because container-ports-check is ignored
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: (postgres-exporter) The container is running with a low user ID
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: (postgres-exporter) The container running with a low group ID
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: (postgres-exporter) Ephemeral Storage limit is not set
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: (postgres-exporter) Ephemeral Storage request is not set
+[CRITICAL] postgres-exporter/default apps/v1/Deployment: The pod does not have a matching NetworkPolicy
+[WARNING] postgres-exporter/default apps/v1/Deployment: Deployment few replicas
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because the deployment has less than 2 replicas
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because the deployment has less than 2 replicas
+[SKIPPED] postgres-exporter/default apps/v1/Deployment: Skipped because the deployment is not targeted by a HorizontalPodAutoscaler
+[OK] postgres-exporter/default apps/v1/Deployment
+[OK] postgres-exporter/default apps/v1/Deployment
+[OK] web/default apps/v1/Deployment
+[OK] web/default apps/v1/Deployment
+[SKIPPED] web/default apps/v1/Deployment: Skipped because container-cpu-requests-equal-limits is ignored
+[SKIPPED] web/default apps/v1/Deployment: Skipped because container-ports-check is ignored
+[OK] web/default apps/v1/Deployment
+[SKIPPED] web/default apps/v1/Deployment: Skipped because container-resource-requests-equal-limits is ignored
+[CRITICAL] web/default apps/v1/Deployment: The pod does not have a matching NetworkPolicy
+[CRITICAL] web/default apps/v1/Deployment: (web) Ephemeral Storage limit is not set
+[CRITICAL] web/default apps/v1/Deployment: (web) Ephemeral Storage request is not set
+[CRITICAL] web/default apps/v1/Deployment: (web) ImagePullPolicy is not set to Always
+[SKIPPED] web/default apps/v1/Deployment: Skipped because container-ephemeral-storage-request-equals-limit is ignored
+[CRITICAL] web/default apps/v1/Deployment: Container is missing a readinessProbe
+[CRITICAL] web/default apps/v1/Deployment: (web) Image with latest tag
+[SKIPPED] web/default apps/v1/Deployment: Skipped because container-memory-requests-equal-limits is ignored
+[OK] web/default apps/v1/Deployment
+[OK] web/default apps/v1/Deployment
+[OK] web/default apps/v1/Deployment
+[OK] web/default apps/v1/Deployment
+[SKIPPED] web/default apps/v1/Deployment: Skipped because container-seccomp-profile is ignored
+[OK] web/default apps/v1/Deployment: Pod Topology Spread Constraints
+[OK] web/default apps/v1/Deployment
+[SKIPPED] web/default apps/v1/Deployment: Skipped because the deployment has less than 2 replicas
+[SKIPPED] web/default apps/v1/Deployment: Skipped because the deployment is not targeted by a HorizontalPodAutoscaler
+[OK] web/default apps/v1/Deployment
+[OK] web/default apps/v1/Deployment
+[WARNING] web/default apps/v1/Deployment: Deployment few replicas
+[SKIPPED] web/default apps/v1/Deployment: Skipped because the deployment has less than 2 replicas
+[OK] db-ingress-from-web/default networking.k8s.io/v1/NetworkPolicy
+[OK] db-ingress-from-web/default networking.k8s.io/v1/NetworkPolicy
+[OK] db-ingress-from-web/default networking.k8s.io/v1/NetworkPolicy
+[OK] db/default v1/Service
+[OK] db/default v1/Service
+[OK] db/default v1/Service
+[OK] db/default v1/Service
+[OK] kubernetes/default v1/Service
+[OK] kubernetes/default v1/Service
+[OK] kubernetes/default v1/Service
+[OK] kubernetes/default v1/Service
+[OK] postgres-exporter/default v1/Service
+[OK] postgres-exporter/default v1/Service
+[OK] postgres-exporter/default v1/Service
+[OK] postgres-exporter/default v1/Service
+[OK] web/default v1/Service
+[OK] web/default v1/Service
+[OK] web/default v1/Service
+[OK] web/default v1/Service
+RESULT: REVIEW REQUIRED (exit code 1)

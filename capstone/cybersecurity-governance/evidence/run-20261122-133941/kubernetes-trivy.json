@@ -1,0 +1,21 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a204c5-b46a-7ca2-850d-95c018ebf32f",
+  "CreatedAt": "2026-11-22T13:39:55.370834-06:00",
+  "ArtifactName": "capstone/cybersecurity-governance/evidence/run-20261122-133941/kubernetes-manifests.yaml",
+  "ArtifactType": "filesystem",
+  "Results": [
+    {
+      "Target": "kubernetes-manifests.yaml",
+      "Class": "config",
+      "Type": "kubernetes",
+      "MisconfSummary": {
+        "Successes": 10,
+        "Failures": 0
+      }
+    }
+  ]
+}
