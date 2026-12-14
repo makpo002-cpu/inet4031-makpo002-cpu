@@ -1,0 +1,11 @@
+Application service account
+no
+no
+no
+no
+no
+
+Prometheus service account
+yes
+yes
+no

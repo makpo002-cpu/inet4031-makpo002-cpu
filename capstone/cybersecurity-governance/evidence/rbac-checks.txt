@@ -1,0 +1,14 @@
+Kubernetes RBAC permission checks
+Date: Sun Nov 22 13:09:34 CST 2026
+
+APPLICATION SERVICE ACCOUNT
+no
+no
+no
+no
+no
+
+PROMETHEUS SERVICE ACCOUNT
+yes
+yes
+no

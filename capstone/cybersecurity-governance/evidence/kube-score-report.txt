@@ -1,0 +1,77 @@
+apps/v1/Deployment db in default                                              💥
+    path=/Users/nazzy/inet4031-makpo002-cpu/capstone/cybersecurity-governance/evidence/app-deployments.yaml
+    [CRITICAL] Container Security Context User Group ID
+        · postgres -> The container is running with a low user ID
+            A userid above 10 000 is recommended to avoid conflicts with the host. Set
+            securityContext.runAsUser to a value > 10000
+        · postgres -> The container running with a low group ID
+            A groupid above 10 000 is recommended to avoid conflicts with the host. Set
+            securityContext.runAsGroup to a value > 10000
+    [CRITICAL] Container Image Pull Policy
+        · postgres -> ImagePullPolicy is not set to Always
+            It's recommended to always set the ImagePullPolicy to Always, to make sure that the
+            imagePullSecrets are always correct, and to always get the image you want.
+    [CRITICAL] Container Ephemeral Storage Request and Limit
+        · postgres -> Ephemeral Storage limit is not set
+            Resource limits are recommended to avoid resource DDOS. Set
+            resources.limits.ephemeral-storage
+        · postgres -> Ephemeral Storage request is not set
+            Resource requests are recommended to make sure the application can start and run
+            without crashing. Set resource.requests.ephemeral-storage
+    [CRITICAL] Pod NetworkPolicy
+        · The pod does not have a matching NetworkPolicy
+            Create a NetworkPolicy that targets this pod to control who/what can communicate
+            with this pod. Note, this feature needs to be supported by the CNI implementation
+            used in the Kubernetes cluster to have an effect.
+    [CRITICAL] Container Security Context ReadOnlyRootFilesystem
+        · postgres -> Container has no configured security context
+            Set securityContext to run the container in a more secure context.
+apps/v1/Deployment postgres-exporter in default                               💥
+    path=/Users/nazzy/inet4031-makpo002-cpu/capstone/cybersecurity-governance/evidence/app-deployments.yaml
+    [CRITICAL] Pod NetworkPolicy
+        · The pod does not have a matching NetworkPolicy
+            Create a NetworkPolicy that targets this pod to control who/what can communicate
+            with this pod. Note, this feature needs to be supported by the CNI implementation
+            used in the Kubernetes cluster to have an effect.
+    [CRITICAL] Container Ephemeral Storage Request and Limit
+        · postgres-exporter -> Ephemeral Storage limit is not set
+            Resource limits are recommended to avoid resource DDOS. Set
+            resources.limits.ephemeral-storage
+        · postgres-exporter -> Ephemeral Storage request is not set
+            Resource requests are recommended to make sure the application can start and run
+            without crashing. Set resource.requests.ephemeral-storage
+    [CRITICAL] Container Security Context ReadOnlyRootFilesystem
+        · postgres-exporter -> Container has no configured security context
+            Set securityContext to run the container in a more secure context.
+    [CRITICAL] Container Security Context User Group ID
+        · postgres-exporter -> The container is running with a low user ID
+            A userid above 10 000 is recommended to avoid conflicts with the host. Set
+            securityContext.runAsUser to a value > 10000
+        · postgres-exporter -> The container running with a low group ID
+            A groupid above 10 000 is recommended to avoid conflicts with the host. Set
+            securityContext.runAsGroup to a value > 10000
+    [CRITICAL] Container Image Pull Policy
+        · postgres-exporter -> ImagePullPolicy is not set to Always
+            It's recommended to always set the ImagePullPolicy to Always, to make sure that the
+            imagePullSecrets are always correct, and to always get the image you want.
+apps/v1/Deployment web in default                                             💥
+    path=/Users/nazzy/inet4031-makpo002-cpu/capstone/cybersecurity-governance/evidence/app-deployments.yaml
+    [CRITICAL] Container Image Tag
+        · web -> Image with latest tag
+            Using a fixed tag is recommended to avoid accidental upgrades
+    [CRITICAL] Container Image Pull Policy
+        · web -> ImagePullPolicy is not set to Always
+            It's recommended to always set the ImagePullPolicy to Always, to make sure that the
+            imagePullSecrets are always correct, and to always get the image you want.
+    [CRITICAL] Pod NetworkPolicy
+        · The pod does not have a matching NetworkPolicy
+            Create a NetworkPolicy that targets this pod to control who/what can communicate
+            with this pod. Note, this feature needs to be supported by the CNI implementation
+            used in the Kubernetes cluster to have an effect.
+    [CRITICAL] Container Ephemeral Storage Request and Limit
+        · web -> Ephemeral Storage limit is not set
+            Resource limits are recommended to avoid resource DDOS. Set
+            resources.limits.ephemeral-storage
+        · web -> Ephemeral Storage request is not set
+            Resource requests are recommended to make sure the application can start and run
+            without crashing. Set resource.requests.ephemeral-storage

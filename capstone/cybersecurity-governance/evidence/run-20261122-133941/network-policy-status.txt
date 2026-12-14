@@ -1,0 +1,11 @@
+NetworkPolicy: db-ingress-from-web
+Protected selector: app=db
+Allowed sources: app=web, app=postgres-exporter
+Allowed port: TCP 5432
+
+Local CNI: kindnet
+NetworkPolicy enforcement: UNVERIFIED
+
+Authorized and unauthorized connectivity tests did not
+establish successful authorized connectivity and blocked
+unauthorized connectivity. Do not report enforcement as passed.

@@ -1,0 +1,31 @@
+NETWORK POLICY TEST RESULTS
+Platform: Docker Desktop Kubernetes
+CNI: kindnet
+
+Configured policy:
+db-ingress-from-web
+Namespace: default
+Protected selector: app=db
+Allowed sources:
+- app=web
+- app=postgres-exporter
+Allowed port: TCP 5432
+
+Observed results:
+- Database localhost health check: accepting connections
+- Unauthorized client 1: no response
+- Unauthorized client 2: no response
+- Actual web pod: no response
+- Authorized test pod labeled app=web: no response
+- Database service endpoint: 10.244.0.4:5432
+
+Assessment:
+The NetworkPolicy object and selectors are configured.
+However, positive-control connectivity also failed.
+The cluster uses kindnet, which does not provide
+Kubernetes NetworkPolicy enforcement.
+
+The two unauthorized connection failures therefore
+cannot be accepted as proof of policy enforcement.
+NetworkPolicy enforcement remains unverified.
+A policy-capable CNI is required for definitive tests.
